@@ -23,7 +23,7 @@ from pathlib import Path
 from typing import Any
 
 try:
-    from docxtpl import DocxTemplate
+    from docform import DocxTemplate
 except ImportError:  # pragma: no cover
     DocxTemplate = None
 
